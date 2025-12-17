@@ -1,0 +1,522 @@
+/sb5n/5fcn6f5g
+/sbin/ifconfig
+nmcli
+df -h
+exit
+sudo aot update
+sudo apt update
+sudo apt upgrade
+sudo apt update
+sudo apt install openssh-server -y
+sudo systemctl status ssh
+sudo ufw allow ssh
+sudo ufw allow enbale
+sudo ufw allow enable
+sudo ufw enable
+sudo systemctl status ssh
+reboot now
+sudo reboot now
+ls
+sudo apt install apache2
+sudo ufw allow 80/tcp
+sudo ufw allow 443/tcp
+sudo ufw status
+sudo reboot now
+nano
+crontab -l
+sudo reboot now
+df -h
+ls
+ls -tclh
+ls
+mkdir ETOH
+mv ./ETOH/
+ls
+mv ./bash_script ./ETOH/
+ls
+cd ETOH/
+ls
+cd bash_script/
+ls
+pwd
+ls -tclh
+ls /var/www/
+ls -tclh /var/www/
+sudo su
+ls
+pwd
+ls -tclh /var/www/
+ls -tclh /var/www/html/
+dir0="/home/timmelab/ETOH/bash_script"
+cp $dir0"/ETOH_power_status.png" /var/www/html
+ls /var/www/html/
+ls -tclh /var/www/html/
+cp $dir0"/ETOH_power_status_120min.png" /var/www/html
+cp $dir0"/ETOH_power_status_24hr.png" /var/www/html
+cp $dir0"/ETOH_temp_24hr.png" /var/www/html
+cp $dir0"/ETOH_humid_24hr.png" /var/www/html
+cp $dir0"/ETOH_vapor_sensor_status.png" /var/www/html
+cp $dir0"/ETOH_vapor_sensor_status_120min.png" /var/www/html
+cp $dir0"/ETOH_vapor_sensor_status_8hr.png" /var/www/html
+cp $dir0"/ETOH_vapor_sensor_status_24hr.png" /var/www/html
+ls -tclh /var/www/html/
+ls
+cd /var/www/html/
+ls
+cp  index.html index_old.html 
+nano index.html 
+rm index.html 
+ls
+nano index.html 
+ls
+exit
+ls
+ls /dev/
+ls
+cd ETOH/
+ks
+ls
+cd bash_script/
+ls
+nano ETOH_microphone_temp_humid_vapor.py 
+ls /dev/
+pwd
+ls -tclh
+ls /dev/ttyUSB0 
+ls -tclh /dev/ttyUSB0 
+chmod 666 /dev/ttyUSB0 
+sudo chmod 666 /dev/ttyUSB0 
+ls -tclh /dev/ttyUSB0 
+ls
+ls -tclh
+tail -n 100 ./ETOH_microphone_temp_humid_vapor_data.txt
+date
+htop
+sudo apt  install htop
+htop
+tail -n 100 ./ETOH_microphone_temp_humid_vapor_data.txt
+tail -n 1000 ./ETOH_microphone_temp_humid_vapor_data.txt
+whomai
+whoami
+finger timmelab
+exit
+df -h
+htop
+df -h
+ls
+pwd
+ls
+ls /home/timmelab/ETOH/bash_script/ETOH_microphone_temp_humid_vapor_shell.txt 
+export EDITOR=nano
+crontab -e
+ls
+cd ETOH/
+ls
+cd bash_script/
+ls
+chmod +x ./ETOH_microphone_temp_humid_vapor_shell.txt 
+cat ETOH_microphone_temp_humid_vapor_shell
+cat  ./ETOH_microphone_temp_humid_vapor_shell
+cat  ./ETOH_microphone_temp_humid_vapor_shell.txt 
+ls
+./ETOH_microphone_temp_humid_vapor_shell.txt 
+nano ./ETOH_microphone_temp_humid_vapor_shell.txt 
+./ETOH_microphone_temp_humid_vapor_shell.txt 
+sudo apt install gnuplot
+python
+python3
+./ETOH_microphone_temp_humid_vapor_shell.txt 
+cat ./ETOH_microphone_temp_humid_vapor_shell.txt 
+ls
+cat ./ETOH_microphone_temp_humid_vapor_shell.txt 
+./ETOH_microphone_temp_humid_vapor_shell.txt 
+stat /dev/ttyUSB0
+sudo usermod -a -G dialout timmelab
+sudo reboot now
+nmcli
+ls
+cd ./ETOH/
+ls
+cd bash_script/
+ls
+./ETOH_microphone_temp_humid_vapor_shell.txt 
+ls /home/timmelab/ETOH/bash_script/ETOH_power_4min.txt
+cat /home/timmelab/ETOH/bash_script/ETOH_power_4min.txt
+./ETOH_microphone_temp_humid_vapor_shell.txt 
+export EDITO=nano
+crontab -e
+sudo reboot now
+cd ./ETOH/
+ls
+cd bash_script/
+ls
+ls -tclh
+cat ETOH_microphone_temp_humid_vapor_shell.txt
+gnuplot $dir0"/"plot_ETOH_microphone_temp_humid_vapor.txt
+gnuplot ./plot_ETOH_microphone_temp_humid_vapor.txt
+nano plot_ETOH_microphone_temp_humid_vapor.txt
+gnuplot ./plot_ETOH_microphone_temp_humid_vapor.txt
+nano plot_ETOH_microphone_temp_humid_vapor.txt
+gnuplot ./plot_ETOH_microphone_temp_humid_vapor.txt
+nano plot_ETOH_microphone_temp_humid_vapor.txt
+gnuplot ./plot_ETOH_microphone_temp_humid_vapor.txt
+ls -tclh /dev/ttyUSB0 
+ls -tclh
+pwd
+ls
+htop
+cd ./ETOH/bash_script/
+kks
+ls
+ls tclh
+ls -tclh
+exit
+sudo shutdown now
+ls
+cd ETOH/
+ls
+cd bash_script/
+ls
+tail -n 20 ./ETOH_microphone_temp_humid_vapor_data.txt 
+ls
+nano ./plot_ETOH_microphone_temp_humid_vapor.txt
+ls
+sudo si
+sudo su
+htop
+exit
+echo "This is the body of the email" | mail -s "This is the subject line" hedoklee@gmail.com
+cat /var/www/html/index.html 
+ls
+cd ETOH/
+ls
+cd bash_script/
+ls
+cat plot_ETOH_microphone_temp_humid_vapor.txt 
+exit
+cd ./bas
+ls
+cd ./ETOH/
+ls
+cd bash_script/
+ls
+cat plot_ETOH_microphone_temp_humid_vapor.txt 
+exit
+historygrep nmcli
+history|grep nmcli
+nmcli
+clear
+nmcli
+nmclie device show
+clear all
+clear
+/sbin/ifconfig
+sudo apt install net-tools
+clear
+/sbin/ifconfig
+exit
+ls
+pwd
+ls
+cd ETOH/
+ls
+cd bash_script/
+ls
+pwd
+clear all
+clear
+cd /home/timmelab/ETOH/bash_script
+ls
+cat ./ETOH_microphone_temp_humid_vapor_shell.txt 
+exit
+sudo su
+ls
+cd ETOH/
+ls
+cd bash_script/
+ls
+cat plot_ETOH_microphone_temp_humid_vapor.txt 
+exir
+exit
+ls
+cd ETOH/
+ls
+cd bash_script/
+ls
+ls *email*
+nano ./ETOH_microphone_email.py 
+cat ./ETOH_microphone_email.py 
+nano ./ETOH_microphone_down_email.txt
+ls
+nano ./ETOH_microphone_down_email_list.txt
+nano ./ETOH_microphone_down_email.txt
+mv ./ETOH_microphone_down_email_send.txt
+mv ././ETOH_microphone_down_email.txt. /ETOH_microphone_down_email_send.txt
+mv ././ETOH_microphone_down_email.txt /ETOH_microphone_down_email_send.txt
+mv ./ETOH_microphone_down_email.txt /ETOH_microphone_down_email_send.txt
+mv ./ETOH_microphone_down_email.txt ./ETOH_microphone_down_email_send.txt
+ls
+nano ./ETOH_microphone_down_email_send.txt
+chmod +x ./ETOH_microphone_down_email_send.txt 
+./ETOH_microphone_down_email_send.txt 
+nano ./ETOH_microphone_down_email_send.txt
+./ETOH_microphone_down_email_send.txt
+nano ./ETOH_microphone_down_email_send.txt
+./ETOH_microphone_down_email_send.txt
+ls
+cat ./ETOH_microphone_down_email_list.txt 
+nano ./ETOH_microphone_down_email_list.txt 
+./ETOH_microphone_down_email_send.txt
+ls
+python3 ETOH_microphone_email.py
+pip3 install numpy
+sudo apt update
+sudo apt install python3-numpy
+ls
+python3 ETOH_microphone_email.py
+ls
+nano ETOH_microphone_email.py
+python3 ETOH_microphone_email.py
+ls
+nano ./ETOH_microphone_temp_humid_vapor_shell.txt
+nano ./ETOH_microphone_down_email_list.txt 
+cat ./ETOH_microphone_temp_humid_vapor_shell.txt 
+nano ./plot_ETOH_microphone_temp_humid_vapor.txt 
+ls -tclh
+cat ./ETOH_microphone_temp_humid_vapor_shell.txt 
+cat /var/www/html/index.html 
+ls -tclh
+cat ./ETOH_microphone_temp_humid_vapor_shell.txt 
+nano ./plot_ETOH_microphone_temp_humid_vapor.txt 
+ls
+nano ./plot_ETOH_microphone_temp_humid_vapor.txt 
+nano ./ETOH_microphone_temp_humid_vapor_shell.txt 
+nano ./plot_ETOH_microphone_temp_humid_vapor.txt 
+cat ./ETOH_microphone_temp_humid_vapor_data.tx
+cat ./ETOH_microphone_temp_humid_vapor_data.txt 
+cat ./ETOH_microphone_temp_humid_vapor.txt 
+cat ./ETOH_microphone_temp_humid_vapor_shell.txt 
+nano ./ETOH_microphone_temp_humid_vapor_shell.txt 
+exit
+cd ./ETOH/bash_script/
+ls
+pwd
+ls
+ls *data*
+tail -n 600 ETOH_microphone_temp_humid_vapor_data.txt|awk{'print $3'}
+tail -n 600 ETOH_microphone_temp_humid_vapor_data.txt|awk {'print $3'}
+tail -n 600 ETOH_microphone_temp_humid_vapor_data.txt|awk {'print $1'}
+tail -n 600 ETOH_microphone_temp_humid_vapor_data.txt|awk {'print $2'}
+tail -n 600 ETOH_microphone_temp_humid_vapor_data.txt|awk {'print $3'}
+tail -n 600 ETOH_microphone_temp_humid_vapor_data.txt|awk {'print $4'}
+tail -n 600 ETOH_microphone_temp_humid_vapor_data.txt|awk {'print $5'}
+ls
+cat ./ETOH_microphone_email.py 
+ls
+./ETOH_microphone_down_email_send.txt
+ls
+cat /home/timmelab/ETOH/bash_script/ETOH_microphone_down_email_list.txt
+for i in $(cat /home/timmelab/ETOH/bash_script/ETOH_microphone_down_email_list.txt);do echo ${i};done
+./ETOH_microphone_down_email_send.txt
+ls
+python3 ETOH_microphone_email.py
+crontab -l
+dir0="/home/timmelab/ETOH/bash_script"
+python3 $dir0"/"ETOH_microphone_email.py
+crontab -l
+ls
+ls /var/www/
+ls /var/www/html/
+ls -tclh /var/www/html/
+cat  /var/www/html/index.html 
+cat ./plot_ETOH_microphone_temp_humid_vapor.txt 
+ls
+cat ./ETOH_power_8hr.txt 
+nano plot_ETOH_microphone_temp_humid_vapor.txt 
+ls
+gnuplot ./plot_ETOH_microphone_temp_humid_vapor.txt 
+ls -tclh
+cat plot_ETOH_microphone_temp_humid_vapor.txt 
+cat ./ETOH_power_8hr.txt 
+head -n 100./ETOH_power_8hr.txt 
+head -n 100 ./ETOH_power_8hr.txt 
+head -n 200 ./ETOH_power_8hr.txt 
+head -n 2000 ./ETOH_power_8hr.txt 
+date
+head -n 5000 ./ETOH_power_8hr.txt 
+head -n 100 ./ETOH_power_8hr.txt 
+head -n 5000 ./ETOH_power_8hr.txt 
+head -n 50000 ./ETOH_power_8hr.txt 
+ls -tclh
+tail -n 100 ./ETOH_power_8hr.txt 
+cat plot_ETOH_microphone_temp_humid_vapor.txt 
+tail -n 100 ./ETOH_power_8hr.txt 
+gnuplot tmp.txt 
+cat plot_ETOH_microphone_temp_humid_vapor.txt 
+exit
+cd ./ETOH/
+cd bash_script/
+ls
+nano tmp.txt
+gnuplot tmp.txt 
+ls -tclh
+nano tmp.txt 
+cat plot_ETOH_microphone_temp_humid_vapor.txt 
+nano plot_ETOH_microphone_temp_humid_vapor.txt 
+ls
+pwd
+nano /home/timmelab/ETOH/bash_script/ETOH_microphone_down_email_list.txt
+clear
+nano /home/timmelab/ETOH/bash_script/ETOH_microphone_down_email_list.txt
+ls
+nano /home/timmelab/ETOH/bash_script/ETOH_microphone_down_email_list.txt
+nano ./ETOH_microphone_temp_humid_vapor_shell.txt 
+nano /home/timmelab/ETOH/bash_script/ETOH_microphone_down_email_list.txt
+clear
+export EDITOR=nano
+clear
+export EDITOR=nano
+crontab -e
+cronatb -l
+crontab -l
+clear all
+clear
+crontab -l
+crontab -e
+crontab -l
+nano /home/timmelab/ETOH/bash_script/ETOH_microphone_down_email_list.txt
+date
+crontab -l
+date
+nano /home/timmelab/ETOH/bash_script/ETOH_microphone_down_email_list.txt
+ls
+nano /home/timmelab/ETOH/bash_script/ETOH_microphone_temp_humid_vapor.py 
+sudo su
+ls
+cd ./ETOH/
+ls
+cd bash_script/
+ls
+ls -tclh
+crontab -l
+ls
+exit
+ls
+cd ./ETOH/
+cd bash_script/
+ls
+cat ETOH_microphone_down_email_list.txt 
+nano ETOH_microphone_down_email_list.txt 
+sudo shutdown now
+exit
+sudo su
+ifconfig
+dmesg
+sudo
+sudo dmesg
+network-manager
+NetworkManager 
+NetworkManager --help
+NetworkManager --print-config
+sudo nano /etc/NetworkManager/NetworkManager.conf 
+sudo reboot
+sudo dmesg
+sudo passwd
+passwd
+sudo passwd
+sudo reboot
+sudo passwd
+ls -lah /etc/pam
+ls -lah /etc/pam*
+sudo nano /etc/pam.d/common-password 
+sudo reboot
+sudo passwd
+sudo nano /etc/pam.d/common-password 
+sudo reboot
+sudo su
+sudo su && passwd timmelab
+sudo nano /etc/pam.d/common-password 
+sudo reboot
+passwd
+sudo passwd
+passwd
+sudo nano /etc/pam.d/common-password 
+passwd
+sudo reboot
+passwd
+sudo nano /etc/pam.d/common-password 
+sudo reboot
+passwd
+sudo nano /etc/pam.d/common-password 
+sudo reboot
+passwd
+sudo nano /etc/pam.d/common-password 
+sudo reboot
+passwd
+sudo passwd
+sudo reboot
+sudo nano /etc/pam.d/common-password 
+ifconfig
+ls lah
+alias fucking=sudo
+alias lsa='ls -lah'
+lsa
+lsa ETOH
+cd ETOH/bash_script/
+lsa
+fucking apt-install neovim
+fucking apt install neovim
+neovim ETOH_microphone_down_email_list.txt 
+nvim ETOH_microphone_down_email_list.txt 
+service
+service --status-all
+sudo systemctl list-unit-files
+sudo systemctl list-unit-files | grep -i enabled
+sudo lsof -i :8080
+sudo lsof -i :*
+sudo lsof -i 
+systemctl status apache2
+sudo cat /etc/rc.local
+lsa ~
+cat .bashrc
+cat ~/.bashrc
+lsa /etc/rc*
+lsa /etc/rc.*
+lsa /etc/rc
+lsa /etc/rc*
+apache2ctl -S
+lsa /var/www/html
+cat /var/www/html/index.html 
+lsa /etc/apache2/sites-enabled/
+cat /etc/apache2/sites-enabled/000-default.conf 
+sudo lsof /var/www/html/ETOH_humid_24hr.png 
+crontab -l
+cat ETOH_microphone_temp_humid_vapor_shell.txt
+nvim ETOH_microphone_temp_humid_vapor_shell.txt
+lsa
+ls
+ls *.py
+nvim ETOH_microphone_temp_humid_vapor.py
+sudo grep -R "/var/www/html" /
+sudo grep -R "/var/www/html" / 2> /dev/null
+ls
+fwupdmgr get-upgrades
+nvim
+ls
+exit
+ifconfig
+exit
+ls
+lsa
+vim
+vim .bashrc
+source .bashrc
+lsa
+lsa .ssh
+lsa .local
+lsa .local/share
+cat .sudo_as_admin_successful 
+cat .python_history 
+cat .bash_history
+crontab -l
+cat ETOH/bash_script/ETOH_microphone_temp_humid_vapor_shell.txt

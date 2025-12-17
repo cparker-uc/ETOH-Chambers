@@ -1,0 +1,9 @@
+
+
+file0="/home/timmelab/ETOH/bash_script/ETOH_microphone_down_email_list.txt"
+
+for i in $(cat ${file0})
+do 
+	ET=`date`
+	echo "ETOH pump NOT running at $ET"| mail -s "ETOH pump NOT running at $ET" ${i}
+done

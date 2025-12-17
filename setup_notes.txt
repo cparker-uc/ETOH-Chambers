@@ -1,0 +1,14 @@
+Requirements:
+    - pyserial seems to be the only necessary non-builtin Python package
+    - apache2 server
+    - Open ports 80 & 443 (actually pretty sure 443 isn't necessary since we
+        don't actually use HTTPS)
+    - crontab for scheduling the shell script ETOH_microphone_temp_humid_vapor_shell.txt
+    - gnuplot for creating the pngs
+
+I think an Ubuntu-based Docker image will work well for this
+
+Probably can just use the micromamba:jammy image to get Ubuntu and use mamba to
+manage the environment
+
+

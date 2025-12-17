@@ -1,0 +1,11 @@
+reset
+set terminal png size 800,350
+set output '/home/timmelab/ETOH/bash_script/ETOH_vapor_sensor_status_8hr.png'
+set xrange [0:30000]
+set title "Past 8hours"
+set xtics 5000
+set xlabel 'time (x10 sec)'
+set ylabel 'ETOH level'
+plot '/home/timmelab/ETOH/bash_script/ETOH_power_8hr.txt' using 6 w linespoints ti '' ps 0 pt 7 lw 1 lt rgb "#E74C3C"
+set out
+

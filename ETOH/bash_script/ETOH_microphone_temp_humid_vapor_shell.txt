@@ -1,0 +1,69 @@
+#!/bin/bash
+# I changed the various tail -n X commands to overwrite the file they were previously appending,
+# so we don't have to remove and touch them each time through (not sure why he did the touch in the first place)
+
+dir0="/home/timmelab/ETOH/bash_script"
+
+#Conect with Arduino and record
+python3 $dir0"/"ETOH_microphone_temp_humid_vapor.py >> $dir0"/"ETOH_microphone_temp_humid_vapor_data.txt
+
+#Read last 4 min 
+tail -n 240 $dir0"/"ETOH_microphone_temp_humid_vapor_data.txt > $dir0"/"ETOH_power_4min.txt
+
+#Read last 120 min 
+tail -n 7200 $dir0"/"ETOH_microphone_temp_humid_vapor_data.txt > $dir0"/"ETOH_power_120min.txt
+
+#Read last 8 hours
+####
+# For the 8 and 24 hour plots, this reads only every 10th line (awk 'NR % 10 == 0')
+####
+tail -n 28800 $dir0"/"ETOH_microphone_temp_humid_vapor_data.txt|awk 'NR % 10 == 0' > $dir0"/"ETOH_power_8hr.txt
+
+#Read last 24 hours 
+####
+# For the 8 and 24 hour plots, this reads only every 10th line (awk 'NR % 10 == 0')
+####
+tail -n 86400 $dir0"/"ETOH_microphone_temp_humid_vapor_data.txt|awk 'NR % 10 == 0'> $dir0"/"ETOH_power_24hr.txt
+
+####
+#plot the output (based on those txt files just created from the full data file)
+####
+gnuplot $dir0"/"plot_ETOH_microphone_temp_humid_vapor.txt
+
+
+####
+# Put the images where the web server expects them
+####
+cp $dir0"/ETOH_power_status.png" /var/www/html
+cp $dir0"/ETOH_power_status_120min.png" /var/www/html
+cp $dir0"/ETOH_power_status_24hr.png" /var/www/html
+cp $dir0"/ETOH_temp_24hr.png" /var/www/html
+cp $dir0"/ETOH_humid_24hr.png" /var/www/html
+cp $dir0"/ETOH_vapor_sensor_status.png" /var/www/html
+cp $dir0"/ETOH_vapor_sensor_status_120min.png" /var/www/html
+cp $dir0"/ETOH_vapor_sensor_status_8hr.png" /var/www/html
+cp $dir0"/ETOH_vapor_sensor_status_24hr.png" /var/www/html
+
+####
+# 86400 = number of seconds in a day, so this set of commands saves the last 24 hours and deletes the rest
+####
+tail -n 86400 $dir0"/"ETOH_microphone_temp_humid_vapor_data.txt > $dir0"/"ETOH_tmp.txt
+mv $dir0"/"ETOH_tmp.txt $dir0"/"ETOH_microphone_temp_humid_vapor_data.txt
+
+# Clear the temporary files
+#rm $dir0"/"ETOH_power_4min.txt
+#rm $dir0"/"ETOH_power_120min.txt
+#rm $dir0"/"ETOH_power_8hr.txt
+#rm $dir0"/"ETOH_power_24hr.txt
+
+#touch $dir0"/"ETOH_power_4min.txt
+#touch $dir0"/"ETOH_power_120min.txt
+#touch $dir0"/"ETOH_power_8hr.txt
+#touch $dir0"/"ETOH_power_24hr.txt
+
+####
+# Check the microphone data and email if it's too quiet
+####
+python3 $dir0"/"ETOH_microphone_email.py
+
+
