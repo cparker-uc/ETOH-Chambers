@@ -15,6 +15,8 @@ RUN echo "*/5 8-17 * * 1-5 /home/mambauser/ETOH/bash_script/ETOH_microphone_temp
 USER $MAMBA_USER
 
 COPY ETOH /home/mambauser/ETOH
+COPY html /var/www/html
+
 # Set up mamba environment
 RUN micromamba create -n etoh && \
 micromamba install -y -n etoh -c conda-forge pyserial && \
